@@ -26,7 +26,11 @@ All data is stored locally using LocalStorage.
 
 ## Live Demo
 
+https://device-tracking-dashboard.vercel.app/
+
 ## Repository
+
+https://github.com/HerdianBay/device-tracking-dashboard
 
 ## Features
 
